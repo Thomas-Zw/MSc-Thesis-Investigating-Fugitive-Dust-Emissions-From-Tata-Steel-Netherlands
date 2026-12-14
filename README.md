@@ -7,10 +7,10 @@ Below a description of the repository is given.
 The description consists of 3 parts, first the structure, then the working flow, and finally a description of what the different scripts do.
 Model output is not stored as it is large, but can be easily retrieved after simulations. 
 The model output used is:
-    - tata_steel_nl.column.*
-    - tata_setel_nl.default.*
-    - u, v, ustar, and PM10 .xy, .xz, and .yz (retrieved with cross_to_nc.py)
-    - ustar.xy.* and PM10.emis (CHECK THIS NAME)
+- tata_steel_nl.column.*
+- tata_setel_nl.default.*
+- u, v, ustar, and PM10 .xy, .xz, and .yz (retrieved with cross_to_nc.py)
+- ustar.xy.* and PM10.emis (CHECK THIS NAME)
 
 ------ Structure ------
 - /ERA5_reetrieval: contains the two scripts needed to download the required ERA5 data for model simulations.
