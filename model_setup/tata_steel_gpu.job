@@ -1,0 +1,20 @@
+#!/bin/bash
+
+#SBATCH --job-name=gpu
+#SBATCH --output=mhh-%j.out
+#SBATCH --error=mhh-%j.err
+#SBATCH --partition=gpu
+#SBATCH --ntasks=1
+#SBATCH --job-name=MicroHH_2020_1_2
+#SBATCH --mail-type=ALL
+#SBATCH --mail-user=thomas.zwartveld@wur.nl
+#SBATCH --cpus-per-task=16
+#SBATCH --ntasks-per-core=1
+#SBATCH --time=04:30:00
+#SBATCH --gpus-per-node=1
+#SBATCH --mem=16G
+
+source ~/setup_env.sh
+
+./microhh init tata_steel_nl
+./microhh run tata_steel_nl
