@@ -3,7 +3,7 @@
 This repository functions as a suplement to my MSc Thesis. 
 It includes the code I changed/wrote to do the data analysis, to MicroHH, and to analyse the output (against observations). 
 
-Below the content of the repository is given.
+Below a description of the repository is given.
 The description consists of 3 parts, first the structure, then the working flow, and finally a description of what the different scripts do.
 Model output is not stored as it is large, but can be easily retrieved after simulations. 
 The model output used is:
