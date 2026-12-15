@@ -10,7 +10,7 @@ The model output used is:
 - tata_steel_nl.column.*
 - tata_setel_nl.default.*
 - u, v, ustar, and PM10 .xy, .xz, and .yz (retrieved with cross_to_nc.py)
-- ustar.xy.* and PM10.emis (CHECK THIS NAME)
+- ustar.xy.* and PM10_emission.*
 
 ------ Structure ------
 - /ERA5_reetrieval: contains the two scripts needed to download the required ERA5 data for model simulations.
