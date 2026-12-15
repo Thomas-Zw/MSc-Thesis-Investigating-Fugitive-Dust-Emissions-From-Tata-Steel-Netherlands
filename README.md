@@ -25,10 +25,12 @@ The model output used is:
     - tata_setel_nl.ini.base
 
 - /results: contains the scripts used to create the results (i.e. figures and numbers).
-    - chapter_2_code.py
-    - chapter_3_code.py 
+    - chapter_2_code.py (reduced version has the output cleared)
+    - chapter_3_code.py (reduced version has the output cleared)
+    - cross_to_nc.py
     - emis_diff_ws_over_time.py
     - res_us_pm10_plot.py
+    - vgrid.py
 
 ------ Working flow ------
 1. Running without emissions
@@ -47,10 +49,14 @@ The model output used is:
 
 
 ------ Scripts ------
+- avg_ustar.py used to determine the average ustar over the piles and how many cells (on average) exceed the threshold.
 - chapter_2_code.py used to create the figures of chapter 2. Also used for the case selection.
-- chapter_3_code.py used for figures and numbers in chapter 3 unless the figure/number is indicated at one of the scripts below
-- res_us_pm10_plot.py is used for the plot in chapter 4 (ustar and emissions for different resolutions)
-- pm10_vs_ustar.py used for the plots that  plot the ustar and pm10 emissions over time for a model run
-- avg_ustar.py used to determine the average ustar over the piles and how many cells (on average) exceed the threshold
-- emis_reduc.py used to determine the reduction in emissions per pile between two runs
-- emis_diff_ws_over_time_9_12 used for the emissions (60 min averaged) over time for the different wind speeds (Fig 3.7)
+- chapter_3_code.py used for figures and numbers in chapter 3 unless the figure/number is indicated at one of the scripts below.
+- create_input_new.py used to initialize a run, changes the ini file and created the files needed for MicroHH to run.
+- cross_to_nc.py used to make the cross sections (see https://microhh.readthedocs.io/en/latest/getting_started/converting_binaries.html)
+- emis_diff_ws_over_time.py used for the emissions (60 min averaged) over time for the different wind speeds (Fig 3.7).
+- emis_reduc.py used to determine the reduction in emissions per pile between two runs.
+- global_settings.py used to set the information for the run (geographic, vgrid, domain, etc.).
+- pm10_vs_ustar.py used for the plots that  plot the ustar and pm10 emissions over time for a model run.
+- res_us_pm10_plot.py is used for the plot in chapter 4 (ustar and emissions for different resolutions).
+- vgrid.py used for the figure of the vertical grid.
